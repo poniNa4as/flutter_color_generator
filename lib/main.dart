@@ -74,7 +74,6 @@ class _MyHomePageState extends State<MyHomePage> {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-             
                 Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
@@ -83,7 +82,6 @@ class _MyHomePageState extends State<MyHomePage> {
                     _buildDiamond(_diamondColors[1]),
                     const SizedBox(width: 20),
                     _buildDiamond(_diamondColors[2]),
-    
                   ],
                 ),
                 const SizedBox(height: 20),
@@ -97,11 +95,10 @@ class _MyHomePageState extends State<MyHomePage> {
                   child: const Text('Hello there'),
                 ),
                 const SizedBox(height: 20),
-                
+
                 Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    
                     _buildDiamond(_diamondColors[3]),
                     const SizedBox(width: 20),
                     _buildDiamond(_diamondColors[4]),
